@@ -1,4 +1,5 @@
 全部,#genre#
+全部,#genre#
 CCTV1,http://118.193.115.2:9901/tsfile/live/0001_1.m3u8?key=txiptv
 CCTV1,http://120.198.84.146:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV1,http://120.238.85.131:9901/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -15,6 +16,8 @@ CCTV3,http://107.150.60.122/live/cctv3hd.m3u8
 CCTV4,http://118.193.115.2:9901/tsfile/live/0004_1.m3u8?key=txiptv
 CCTV4,http://120.198.84.146:9901/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV4,http://183.62.8.58:50085/tsfile/live/faacts/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV4K,http://8.134.101.151/cctv4k
+CCTV4K,http://8.134.101.151/cctvnews.php?id=cctv4k
 CCTV5,http://118.193.115.2:9901/tsfile/live/0005_1.m3u8?key=txiptv
 CCTV5,http://120.198.84.146:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV5,http://120.238.85.131:9901/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -59,17 +62,18 @@ CCTV13,http://120.198.95.220:9901/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&
 CCTV13,http://183.62.8.58:50085/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV13,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv13hd
 CCTV15,http://183.62.8.58:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV16,http://8.138.7.223/so/tool/live/20261107125831_00027.m3u8
+
 CCTV17,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd
 CCTV9,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd
 CCTV9,http://107.150.60.122/live/cctv9hd.m3u8
 CCTV7，http://107.150.60.122/live/cctv7hd.m3u8
 CCTV6,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd
 
+东森新闻,http://50.7.38.210:8072/ettvnews/playlist.m3u8?
 凤凰中文,http://120.238.85.131:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
-东森新闻,http://50.7.38.210:8072/ettvnews/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=a0596cb1ee5d7e49fc660ba5983f8cef
+tid=mcd0148723081a&ct=11534127487&tsum=a0596cb1ee5d7e49fc660ba5983f8cef
 凤凰中文[720],http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
-凤凰中文[720],http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
-凤凰资讯[720],http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
 无线新闻台[720],http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
 
 北京卫视,http://120.198.84.146:9901/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -107,7 +111,6 @@ CCTV13,http://8.134.101.151/cctvnews.php?id=cctv13
 CCTV13,http://8.138.7.223/so/tool/live/20261201111447_00012.m3u8
 CCTV14,http://8.138.7.223/so/tool/live/20261201111447_00013.m3u8
 CCTV15,http://8.138.7.223/so/tool/live/20261201111447_00014.m3u8
-CCTV16,http://8.138.7.223/so/tool/live/20261107125831_00027.m3u8
 CCTV17,http://8.134.101.151/cctvnews.php?id=cctv17
 CCTV17,http://8.138.7.223/so/tool/live/20261201111447_00015.m3u8
 CCTV2,http://8.134.101.151/cctvnews.php?id=cctv2
@@ -124,8 +127,7 @@ CCTV4,http://8.134.101.151/cctv4-n
 CCTV4,http://8.134.101.151/cctv4-m
 CCTV4,http://8.134.101.151/cctv4o
 CCTV4,http://8.138.7.223/so/tool/live/20261201111447_00002.m3u8
-CCTV4K,http://8.134.101.151/cctv4k
-CCTV4K,http://8.134.101.151/cctvnews.php?id=cctv4k
+
 CCTV5,http://8.134.101.151/cctv5-m
 CCTV5,http://8.134.101.151/cctv5
 CCTV5,http://8.134.101.151/cctv5-n
